@@ -8,7 +8,7 @@ public class Main {
         if (age >= 18) {
             System.out.println("Если возраст человека равен " + age + ", то он совершеннолетний");
         }
-        if (age < 18) {
+        else {
             System.out.println("Если возраст человека равен " + age + ", то он не достиг совершеннолетия, нужно немного подождать");
         }
 
@@ -50,15 +50,15 @@ public class Main {
 
         System.out.println("Задача 5");
 
-        int pupupu = 22;
-        if (pupupu < 5) {
-            System.out.println("Если возраст ребенка равен " + pupupu + ", то ему нельзя кататься на аттракционе");
+        int vozrastRebenka = 22;
+        if (vozrastRebenka < 5) {
+            System.out.println("Если возраст ребенка равен " + vozrastRebenka + ", то ему нельзя кататься на аттракционе");
         }
-        if (pupupu >= 5 & pupupu <= 14) {
-            System.out.println("Если возраст ребенка равен " + pupupu + ", то ему можно кататься в сопровождении взрослого");
+        if (vozrastRebenka >= 5 & vozrastRebenka <= 14) {
+            System.out.println("Если возраст ребенка равен " + vozrastRebenka + ", то ему можно кататься в сопровождении взрослого");
         }
-        if (pupupu > 14) {
-            System.out.println("Если возраст ребенка равен " + pupupu + ", то ему можно кататься на аттракционе без сопровождения взрослого");
+        if (vozrastRebenka > 14) {
+            System.out.println("Если возраст ребенка равен " + vozrastRebenka + ", то ему можно кататься на аттракционе без сопровождения взрослого");
         }
 
         System.out.println("Задача 6");
@@ -66,11 +66,11 @@ public class Main {
         int max = 102;
         int sit = 60;
         int stand = max - sit;
-        int passenger = 31;
+        int passenger = 104;
         if (passenger < sit) {
             System.out.println("В вагоне можно проехать сидя. Добро пожаловать!");
         }
-        if (passenger >= sit) {
+        if (passenger >= sit & passenger <=101) {
             System.out.println("В вагоне можно проехать стоя. Добро пожаловать!");
         }
         if (passenger >= 102) {
@@ -81,10 +81,10 @@ public class Main {
         int one = 1;
         int two = 2;
         int three = 3;
-        if (one >= two && one >= three) {
+        if (one > two && one > three) {
             System.out.println("Наибольшее число: " + one);
         }
-        else if (two >= one && two >= three) {
+        else if (two > one && two > three) {
             System.out.println("Наибольшее число: " + two);
         }
         else {
